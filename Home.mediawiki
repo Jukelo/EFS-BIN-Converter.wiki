@@ -1,1 +1,1 @@
-This wiki will describe how to use EFS BIN Converter to create images and icons for use as replacements in Emperor of the Fading Suns 1.4 and newer.
+This wiki will describe how to use EFS BIN Converter to replace images and icons used in Emperor of the Fading Suns with your own.
